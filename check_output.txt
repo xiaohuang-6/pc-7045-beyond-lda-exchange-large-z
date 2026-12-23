@@ -1,0 +1,22 @@
+PC-7045 BEYOND-LDA EXCHANGE LARGE-Z PARTIAL RESULT VERIFIED
+flint_dps: 80
+sympy_exact_checks: PASS (Thm1 WK2+AiryODE+osc_cancel, Thm2 doubleIBP+moments+loc_nonloc, Thm3 flux, Thm4 Z_N)
+theorem1_b_lda_in: [-0.005628954647, -0.005628954646] (-1/(18*pi^2))
+theorem1_b_lda_out: [-0.001876318216, -0.001876318215] (-1/(54*pi^2))
+theorem1_b_lda_tot: [-0.007505272863, -0.007505272862] (-2/(27*pi^2))
+theorem1_airy_ode_ratios: c1/c0=-1/32 c2/c0=35/2048 c3/c0=-5005/65536 c4/c0=8083075/8388608 avg_y3=-1/24
+theorem1_airy_c1_num_y20: -0.0312478650 (exact -0.0312500000)
+theorem2_airy_conv_rel_err: 6.03e-12
+theorem2_wig_vs_real_rel_err: 5.71e-07
+theorem2_period_avg_w8_w12: w8=-0.750334 w12=-0.749887 (analytic -0.750000)
+theorem2_wigner_airy: bar_B=[-0.008443431971, -0.008443431970] (-1/(12*pi^2)), B=[-0.006567113755, -0.006567113754] (-7/(108*pi^2))
+theorem3_flux_shift: [0.005628954646, 0.005628954647] (+1/(18*pi^2))
+theorem3_slater_airy: bar_B=[-0.002814477324, -0.002814477323] (-1/(36*pi^2)), B=[-0.000938159108, -0.000938159107] (-1/(108*pi^2))
+benchmarks: Abar_o=[0.354048826775, 0.354048826776], B_gea_in=[0.009381591077, 0.009381591078], B_gea_out=[0.003127197025, 0.003127197026]
+arcb22_conj: bar_B_o=[0.026268455018, 0.026268455019], B_o=[0.033773727880, 0.033773727881], B_neu=[0.025330295910, 0.025330295911]
+data_bundle: shards=6 samples=78 raw_bytes=13497 gz_bytes=4950
+gz_sha256_prefix: results_0.json.gz=5ed93fc457a3 results_1.json.gz=c5c5c4cf6f14 results_2.json.gz=e0a1a5a806f0 results_3.json.gz=6b1674ecc390 results_4.json.gz=90642917397d results_5.json.gz=bf3c326254bb
+shard_norm_err_max: s1024=2.870e-11, s3584=1.554e-14
+arcb22_closed_shells_N2_14: ratio=[4.000024, 4.000144], rich_err_max=4.33e-09, lda_err_max=4.86e-09, N14_s3584_err=-1.0042e-03
+tamper_tests: 12/12 PASSED
+privacy_and_hygiene: PASS (0 CRLF, 0 trailing ws, 0 draft markers, 0 private matches)

@@ -1,0 +1,66 @@
+{
+  "problem_id": "PC-007045",
+  "short_id": "PC-7045",
+  "title": "Analytic large-Z coefficients of the beyond-LDA exchange residual in neutral atoms",
+  "claim": "partial result",
+  "problem_remains_open": true,
+  "distinct_from": {
+    "PC-6156": "issue #5260: bump extraction stencils, SO(4) single-shell c_2(N), fractional-HF ghost term, LDA concavity bump, GEA2/HL95 core ratios",
+    "issue_2865": "continuum exchange-only OEP attainment for Coulomb molecules",
+    "issue_5020": "PC-90653: 10/81 gradient coefficient on fixed Gaussian-tail pure-projector benchmark"
+  },
+  "open_parts_unresolved": [
+    "Exact interacting neutral-atom beyond-LDA coefficients Delta B_X (conjectured 1/(4 pi^2)) and Delta C_X along a fixed closed-shell column",
+    "Proof of closed-shell Bohr-atom exact exchange coefficient bar B_o ?= 7/(27 pi^2) and reconciliation with negative continuous 3D Airy-gas outer-edge coefficients",
+    "Line-by-line uniform remainder bound proving o(w^{-1}) for the period-averaged double-IBP 3D Airy-gas integral J(w)"
+  ],
+  "certified_results": {
+    "flint_dps": 80,
+    "theorem1_b_lda_in_exact": "-1/(18*pi^2)",
+    "theorem1_b_lda_in_enclosure": "[-0.005628954647, -0.005628954646]",
+    "theorem1_b_lda_out_exact": "-1/(54*pi^2)",
+    "theorem1_b_lda_out_enclosure": "[-0.001876318216, -0.001876318215]",
+    "theorem1_b_lda_tot_exact": "-2/(27*pi^2)",
+    "theorem1_b_lda_tot_enclosure": "[-0.007505272863, -0.007505272862]",
+    "theorem1_airy_ode_ratios": {
+      "c1/c0": "-1/32",
+      "c2/c0": "35/2048",
+      "c3/c0": "-5005/65536",
+      "c4/c0": "8083075/8388608",
+      "avg_y3": "-1/24"
+    },
+    "theorem2_wigner_airy_bar_B_exact": "-1/(12*pi^2)",
+    "theorem2_wigner_airy_bar_B_enclosure": "[-0.008443431971, -0.008443431970]",
+    "theorem2_wigner_airy_B_exact": "-7/(108*pi^2)",
+    "theorem2_wigner_airy_B_enclosure": "[-0.006567113755, -0.006567113754]",
+    "theorem3_flux_shift_exact": "1/(18*pi^2)",
+    "theorem3_flux_shift_enclosure": "[0.005628954646, 0.005628954647]",
+    "theorem3_slater_airy_bar_B_exact": "-1/(36*pi^2)",
+    "theorem3_slater_airy_bar_B_enclosure": "[-0.002814477324, -0.002814477323]",
+    "theorem3_slater_airy_B_exact": "-1/(108*pi^2)",
+    "theorem3_slater_airy_B_enclosure": "[-0.000938159108, -0.000938159107]",
+    "bohr_leading_Abar_exact": "4*18^(1/3)/(3*pi^2)",
+    "bohr_leading_Abar_enclosure": "[0.354048826775, 0.354048826776]",
+    "gea2_in_exact": "5/(54*pi^2)",
+    "gea2_out_exact": "5/(162*pi^2)",
+    "arcb22_conj_bar_B_o": "7/(27*pi^2)",
+    "arcb22_conj_B_o": "1/(3*pi^2)",
+    "arcb22_conj_B_neutral": "1/(4*pi^2)"
+  },
+  "data_bundle": {
+    "manifest": "data/manifest.json",
+    "total_shards": 6,
+    "total_samples": 78,
+    "total_raw_bytes": 13497,
+    "total_gz_bytes": 4950,
+    "N_range": [2, 14],
+    "Z_range": [10, 2030],
+    "s_values": [1024, 1536, 2048, 2560, 3072, 3584],
+    "solver_model": "unscreened closed-shell hydrogenic Bohr atom"
+  },
+  "verification": {
+    "command": "sh verify.sh",
+    "expected_output": "check_output.txt",
+    "tamper_tests": 12
+  }
+}

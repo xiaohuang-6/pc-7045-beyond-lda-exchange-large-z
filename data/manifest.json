@@ -1,0 +1,126 @@
+{
+  "problem_id": "PC-007045",
+  "short_id": "PC-7045",
+  "solver_sha256": "0c4c830d1b6e624d30eebef7aa1ac959908ba6c94dc81e8d4e70dcab0ef06da0",
+  "compression": "gzip -9 -n (mtime=0, lossless deterministic)",
+  "total_shards": 6,
+  "total_samples": 78,
+  "total_raw_bytes": 13497,
+  "total_gz_bytes": 4950,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "task": 0,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2246,
+      "gz_bytes": 830,
+      "raw_sha256": "1aaa21e538cab776452cc144cf2b8c3869e2f69665494fabb10548281b2f5ba2",
+      "gz_sha256": "5ed93fc457a32fd94cf9189578e2b046b4e79f794d10584bf410b44bcd09efaa",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 1024
+    },
+    {
+      "file": "results_1.json.gz",
+      "task": 1,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2250,
+      "gz_bytes": 837,
+      "raw_sha256": "5cf19e45ce16b1132cb0975ac5bd03bda966b16a8ac2f61aab4a79ab38d0b169",
+      "gz_sha256": "c5c5c4cf6f14cc3d1633abeb512dd1c6452ad79b837d1aab21a52b9f6d9fc67e",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 1536
+    },
+    {
+      "file": "results_2.json.gz",
+      "task": 2,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2252,
+      "gz_bytes": 834,
+      "raw_sha256": "8f7725e800e9aeaceb301dcedc9f7e61a4c608efbb9772369d69011eb3653d69",
+      "gz_sha256": "e0a1a5a806f037442c85535736d0b63fab8cae2c16583abb3d4eb6a47ab1b2b1",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 2048
+    },
+    {
+      "file": "results_3.json.gz",
+      "task": 3,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2244,
+      "gz_bytes": 818,
+      "raw_sha256": "e0b2cf263c9ecc62ce7dc878cbf404040f7e617290b4a8330f1cdb41e2f1f1f3",
+      "gz_sha256": "6b1674ecc390f560bd336990f5587b39ec5bf566a7e8f1031d54f105a9fb9dd6",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 2560
+    },
+    {
+      "file": "results_4.json.gz",
+      "task": 4,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2252,
+      "gz_bytes": 822,
+      "raw_sha256": "6bbc711dc5a2d22e803a1896d050f46f78fa2d1ac18c5f8d19424bd031e50d45",
+      "gz_sha256": "90642917397d217386fc07ef57cfba4c3b0810a05206d3b8535dd8253057ce2c",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 3072
+    },
+    {
+      "file": "results_5.json.gz",
+      "task": 5,
+      "target": 13,
+      "samples": 13,
+      "raw_bytes": 2253,
+      "gz_bytes": 809,
+      "raw_sha256": "7b8d3561e058fbd515ed97afa62056a8e504b2a52c5ff60049d030839523e325",
+      "gz_sha256": "bf3c326254bbfe33e70dcf5e623cd287f4348d87538236352aae84107c7058f9",
+      "N_range": [
+        2,
+        14
+      ],
+      "Z_range": [
+        10,
+        2030
+      ],
+      "s": 3584
+    }
+  ]
+}
